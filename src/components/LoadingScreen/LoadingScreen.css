@@ -1,0 +1,59 @@
+.loading-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 280px;
+  height: 100%;
+  gap: 16px;
+  color: var(--text-secondary);
+}
+
+.loading-cube-spinner {
+  position: relative;
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.spinner-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid rgba(0, 240, 255, 0.16);
+  border-top-color: var(--cyan);
+  animation: glabSpin 0.9s linear infinite;
+}
+
+.spinner-core {
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--blue-bright);
+  transform: rotate(45deg);
+  animation: glabPulse 1.4s ease-in-out infinite;
+}
+
+.loading-label {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  color: var(--cyan);
+}
+
+@keyframes glabSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes glabPulse {
+  0%, 100% {
+    opacity: 0.55;
+    transform: rotate(45deg) scale(0.9);
+  }
+  50% {
+    opacity: 1;
+    transform: rotate(225deg) scale(1.1);
+  }
+}
