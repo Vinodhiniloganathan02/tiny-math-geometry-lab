@@ -123,7 +123,7 @@ export default function Home() {
 
         <div className="hero-content">
           <div className="hero-logo-lockup">
-            <img src="/icons/logo.svg" alt="GEOMETRY LAB" className="hero-logo-img" />
+            <img src={`${import.meta.env.BASE_URL}icons/logo.svg`} alt="GEOMETRY LAB" className="hero-logo-img" />
             <span className="badge">INTERACTIVE AR MATHEMATICS LABORATORY</span>
           </div>
 

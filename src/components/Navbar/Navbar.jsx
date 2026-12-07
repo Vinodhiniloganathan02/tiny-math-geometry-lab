@@ -26,7 +26,7 @@ export default function Navbar({ sidebarOpen, onToggleSidebar }) {
         </button>
 
         <NavLink to="/" className="navbar-brand">
-          <img src="/icons/logo.svg" alt="Geometry Lab Logo" className="brand-logo" />
+          <img src={`${import.meta.env.BASE_URL}icons/logo.svg`} alt="Geometry Lab Logo" className="brand-logo" />
           <div>
             <span className="brand-title">GEOMETRY LAB</span>
             <span className="brand-tag">AR MATHEMATICS STUDIO</span>
